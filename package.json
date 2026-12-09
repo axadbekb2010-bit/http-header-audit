@@ -1,0 +1,16 @@
+{
+  "name": "http-header-audit",
+  "version": "0.1.0",
+  "description": "Audit response headers for common browser security configuration gaps.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs"
+  },
+  "exports": "./index.mjs"
+}
