@@ -60,8 +60,8 @@ A list of findings with header and issue, and a checked header count.
 ## Library
 
 ```js
-import { run } from './index.mjs';
-const result = await run({"headers":{}});
+import { run } from "./index.mjs";
+const result = await run({ headers: {} });
 ```
 
 The CLI accepts a UTF-8 JSON file path as its only argument, or reads JSON from standard input. It writes JSON to stdout. Invalid input produces an error on stderr and exit code 1. It does not modify input files.
